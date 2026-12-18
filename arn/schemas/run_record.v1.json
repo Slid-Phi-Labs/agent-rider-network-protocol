@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "arn.run_record.v1",
+  "title": "ArN RunRecord",
+  "type": "object",
+  "required": ["run_id", "created_at", "head_hash", "event_count", "schema"],
+  "properties": {
+    "schema": { "const": "arn.run_record.v1" },
+    "run_id": { "type": "string", "minLength": 1 },
+    "created_at": { "type": "string" },
+    "head_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$|^$" },
+    "event_count": { "type": "integer", "minimum": 0 },
+    "trail": { "type": "string" },
+    "passport": {
+      "type": "object",
+      "description": "additive optional frozen passport snapshot",
+      "properties": {
+        "agent_id": { "type": "string" },
+        "fp": { "type": "string" },
+        "charter_id": { "type": "string" },
+        "scopes": { "type": "array", "items": { "type": "string" } },
+        "expires_at": { "type": "string" },
+        "membership": { "type": "string" },
+        "ring_id": { "type": "string" }
+      }
+    }
+  }
+}

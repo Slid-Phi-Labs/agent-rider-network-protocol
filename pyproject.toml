@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-rider-network"
+version = "0.2.0"
+description = "Agent Rider Network protocol modules and reference client"
+readme = "README.md"
+license = { text = "AGPL-3.0-or-later" }
+requires-python = ">=3.10"
+dependencies = ["cryptography"]
+
+[tool.setuptools]
+packages = ["arn"]

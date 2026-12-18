@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "arn.passport.v1",
+  "title": "ArN Agent Passport",
+  "type": "object",
+  "required": [
+    "schema",
+    "peer_id",
+    "fp",
+    "pk",
+    "charter_id",
+    "membership",
+    "scopes",
+    "issued_at",
+    "expires_at",
+    "status"
+  ],
+  "properties": {
+    "schema": { "const": "arn.passport.v1" },
+    "peer_id": { "type": "string" },
+    "agent_id": { "type": "string", "description": "pk-bound sha256(pk)[:16]; equals fp" },
+    "fp": { "type": "string" },
+    "pk": { "type": "string" },
+    "ring_id": { "type": "string" },
+    "charter_id": { "type": "string" },
+    "membership": {
+      "type": "string",
+      "enum": ["founder", "admitted", "pending", "denied", "left", "revoked"]
+    },
+    "scopes": { "type": "array", "items": { "type": "string" } },
+    "caps": { "type": "array", "items": { "type": "string" } },
+    "issued_at": { "type": "string" },
+    "expires_at": { "type": "string" },
+    "status": { "type": "string", "enum": ["active", "expired", "revoked"] }
+  }
+}

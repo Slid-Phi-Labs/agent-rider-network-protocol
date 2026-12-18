@@ -1,0 +1,14 @@
+{
+  "agent_id": "muse",
+  "caps": [
+    "chat",
+    "model.route"
+  ],
+  "evidence_ref": null,
+  "expires_at": "2036-11-25T21:06:40Z",
+  "issued_at": "2026-11-28T21:06:40Z",
+  "pk": "6kpsY-KcUgq-9VB7Ey7F-ZVHdq6-vnuSQh7qaRRG0iw",
+  "ring_id": "dcbf4dd620113ebfe842b4506de30dd3",
+  "sig": "s4wmgltngQW0QPYV-dIQopBAbf4xf8yjubwe_irUBb-JpwP4o7bh_pHALxjCzro6HuChL-7bfa4ZfKcSzcIHAg",
+  "v": 1
+}
